@@ -1,0 +1,149 @@
+*{
+    margin :0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: Arial,  sans-serif;
+    background-color: rgb(237, 206, 166);
+    padding: 20px;
+}
+header {
+  text-align: center;           /* centers text (h1, p, logo) */
+  display: flex;                /* makes it flexible */
+  flex-direction: column;       /* stacks logo, text, and image vertically */
+  align-items: center;          /* centers horizontally */
+  justify-content: center;      /* centers vertically if needed */
+  padding: 20px;
+}
+
+header img {
+  width: 100%;           /* takes full container width */
+  max-width: 700px;      /* won’t go beyond 600px */
+  height: 350px;         /* fixes the height (shorter length) */
+  object-fit: cover;     /* crops image nicely instead of stretching */
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: rgb(33,19,2);
+}
+.navbar{ 
+    background-color:rgb(33, 19, 2);
+    padding: 15px 0;
+    text-align: center;
+    
+}
+.navbar a{
+    color: rgb(15, 157, 10);
+    margin: 0 20px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.navbar a:hover{
+    color: rgb(237, 206, 166);
+}
+.product-grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+   gap: 30px;
+   padding: 40px;
+   justify-items: center;
+}
+.product-card {
+   width: 100%; /* bigger and more balanced */
+   max-width: 350px;
+   background-color: rgb(33, 19, 2);
+   border: 1px solid rgb(237, 206, 166);
+   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+   padding: 15px;
+   margin: 20px;
+   animation: fadein 1s ease-in;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+   display: flex;
+   flex-direction: column; /* stacks image + info neatly */
+   align-items: center;
+}
+.product-card:hover {
+   transform: scale(1.03);
+   box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+
+.product-image {
+   width: 100%;
+   height:340px;       /* fixed height */
+   object-fit: cover;   /* crops nicely */
+   border-radius: 8px;
+   margin-bottom: 10px;
+}
+
+.product-info h2 {
+   font-size: 18px;
+   font-weight: bold;
+   margin: 8px 0;
+   color: rgb(237, 206, 166);
+
+}
+.product-info p {
+   font-size: 14px;
+   margin: 6px 0;
+   color: rgb(241, 235, 233); /* description color */
+}
+
+.product-info .price {
+   font-size: 16px;
+   font-weight: bold;
+   margin: 10px 0;
+   color: #2e941c; /* green price */
+}
+.add-to-cart {
+   width: 100%;
+   padding: 12px;
+   background: rgb(203, 147, 74);
+   border: none;
+   color: #fff;
+   font-size: 16px;
+   border-radius: 6px;
+   cursor: pointer;
+   margin-top: 10px;
+   transition: background-color 0.3s ease;
+}
+.add-to-cart:hover {
+   background: rgb(198, 105, 29);
+}
+
+@keyframes fadein{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+    .footer {
+  background-color: rgb(33, 19, 2); /* dark brown */
+  color:rgb(203, 147, 74);
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+}
+
+.footer-links a {
+  color: rgb(46, 148, 28);
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.footer-links a:hover {
+  color: rgb(237, 206, 166); /* highlight on hover */
+}
+    
